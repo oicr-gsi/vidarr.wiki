@@ -5,6 +5,16 @@ See [Plugin Developer's Guide](https://github.com/oicr-gsi/vidarr/blob/master/pl
 # Design
 
 # Interfaces
+## [OutputProvisioner](https://github.com/oicr-gsi/vidarr/blob/master/vidarr-pluginapi/src/main/java/ca/on/oicr/gsi/vidarr/OutputProvisioner.java)
+Collects output data from a workflow and push it into a data store.
+
+### Implementations
+* [NiassaOutputProvisioner](https://github.com/oicr-gsi/vidarr/wiki/NiassaOutputProvisioner)
+
+
+## [WorkflowEngine](https://github.com/oicr-gsi/vidarr/blob/master/vidarr-pluginapi/src/main/java/ca/on/oicr/gsi/vidarr/WorkflowEngine.java)
+Defines an engine that knows how to execute workflows and track the results.
+
 
 # Major Code Paths
 
