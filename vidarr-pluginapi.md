@@ -6,7 +6,7 @@ See [Plugin Developer's Guide](https://github.com/oicr-gsi/vidarr/blob/master/pl
 
 # Interfaces
 ## [OutputProvisioner](https://github.com/oicr-gsi/vidarr/blob/master/vidarr-pluginapi/src/main/java/ca/on/oicr/gsi/vidarr/OutputProvisioner.java)
-Collects output data from a workflow and push it into a data store.
+Collects output data from a workflow and pushes it into a data store.
 
 ### Implementations
 * [NiassaOutputProvisioner](https://github.com/oicr-gsi/vidarr/wiki/NiassaOutputProvisioner)
