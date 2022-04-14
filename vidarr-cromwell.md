@@ -1,3 +1,5 @@
+Parent: [vidarr pluginapi]
+
 # Purpose
 
 # Design
