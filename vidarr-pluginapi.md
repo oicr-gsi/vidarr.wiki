@@ -6,8 +6,9 @@ See [Plugin Developer's Guide](https://github.com/oicr-gsi/vidarr/blob/master/pl
 
 # Interfaces
 
-## Implementations
-
-
 # Major Code Paths
 
+# Plugins
+* [vidarr-cromwell](https://github.com/oicr-gsi/vidarr/wiki/vidarr-cromwell)
+* [vidarr-prometheus](https://github.com/oicr-gsi/vidarr/wiki/vidarr-prometheus)
+* [vidarr-niassa](https://github.com/oicr-gsi/vidarr/wiki/vidarr-niassa)
